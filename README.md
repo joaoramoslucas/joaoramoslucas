@@ -27,6 +27,6 @@ Projeto pessoal voltado ao salão de beleza.
 ## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/joaoramoslucas)
-- [Portfólio](https://joaolucas-tau.vercel.app)
+- [Portfólio](https://joaolucas-six.vercel.app)
 
 Disponível para oportunidades mobile no Brasil, presenciais, híbridas ou remotas.
