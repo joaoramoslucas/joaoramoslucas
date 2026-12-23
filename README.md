@@ -1,26 +1,32 @@
 # João Lucas
 
-**Desenvolvedor Mobile | React Native | TypeScript | iOS & Android**
+**Desenvolvedor Mobile | React Native | TypeScript | JavaScript | iOS & Android**
 
-Desenvolvedor mobile com experiência profissional desde 2023 na criação, manutenção e evolução de aplicações para Android e iOS.
-
-Atuei na Fulltime em soluções de monitoramento de câmeras, gerenciamento de tarefas e comunicação, contribuindo para funcionalidades, correções e melhorias de aplicações.
+Experiência profissional desde 2023 no desenvolvimento e evolução de aplicações mobile. Na Fulltime, atuei em soluções de monitoramento de câmeras, gerenciamento de tarefas, chat, anexos, filtros e permissões.
 
 ## Tecnologias
 
-- React Native, TypeScript e JavaScript
-- React Navigation e integração com módulos nativos
-- Firebase e Git
+- Stack principal: React Native, TypeScript e JavaScript.
+- Integração nativa, SIP/VoIP, React Navigation, Firebase e Git.
+- Conhecimentos complementares: Flutter, SwiftUI e Vue.js.
 
-## Projeto em destaque
+## Projetos autorais
 
 ### [VoIP](https://github.com/joaoramoslucas/VoIP)
+Telefonia IP com React Native e Linphone SDK no Android. Durante o desenvolvimento, validei chamadas de saída e recebimento de chamadas com o aplicativo aberto e encerrado.
 
-Projeto em desenvolvimento voltado à telefonia IP, com React Native, TypeScript, protocolo SIP e integração com o Linphone SDK no Android.
+### DuoLove
+Aplicativo autoral em React Native, anteriormente publicado na loja Android. Projeto descontinuado, com código privado.
+
+### ChefDelivery
+Projeto pessoal.
+
+### [Salão Adriana](https://github.com/joaoramoslucas/SalaoAdriana)
+Projeto pessoal voltado ao salão de beleza.
 
 ## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/joaoramoslucas)
 - [Portfólio](https://joaolucas-tau.vercel.app)
 
-Busco oportunidades em desenvolvimento mobile no Brasil, com foco em qualidade de código e experiência do usuário.
+Disponível para oportunidades mobile no Brasil, presenciais, híbridas ou remotas.
